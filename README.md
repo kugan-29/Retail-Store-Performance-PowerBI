@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f0c29,50:302b63,100:24243e&height=150&section=header&text=&fontSize=80&fontColor=F2C811&animation=Stars&fontAlignY=38&desc=Retail%20Store%20%Performance%20Dashboard&descSize=30&descColor=00F5D4&descAlignY=50" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f0c29,50:302b63,100:24243e&height=150&section=header&text=&fontSize=80&fontColor=F2C811&animation=Stars&fontAlignY=38&desc=📊%20Retail%20Store%20%Performance%20Dashboard&descSize=30&descColor=00F5D4&descAlignY=50" width="100%"/>
 
 <div align="Left">
 
