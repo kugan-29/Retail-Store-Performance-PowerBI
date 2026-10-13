@@ -1,4 +1,8 @@
-# Retail Store Performance Dashboard
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f0c29,50:302b63,100:24243e&height=150&section=header&text=&fontSize=80&fontColor=F2C811&animation=Stars&fontAlignY=38&desc=Retail%20Store%20%Performance%20Dashboard&descSize=30&descColor=00F5D4&descAlignY=50" width="100%"/>
+
+<div align="Left">
 
 ## 📖 Overview
 A Power BI dashboard built on 1,650 retail records, using MySQL for data analysis and DAX for measures.
@@ -39,7 +43,7 @@ A Power BI dashboard built on 1,650 retail records, using MySQL for data analysi
 - `Retail_Store_Performance_1650.csv`: dataset
 - `dashboard.png`: dashboard screenshot
 
-  ## Author
+## Author
 
 **Kugan J**
 Data Analyst | SQL · Power BI · Excel · Python
